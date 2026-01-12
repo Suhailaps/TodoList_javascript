@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple To-Do App</title>
+
+<link rel="stylesheet" href="main.css">
+
+
+</head>
+<body>
+
+    <div class="container">
+        <h1>My To-Do List</h1>
+        
+        <!-- Input and Add Button Section -->
+        <div class="input-group">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="Add a new task..." 
+                class="task-input"
+            >
+            <button 
+                id="add-task-btn" 
+                class="add-btn"
+            >
+                Add
+            </button>
+        </div>
+
+        <!-- To-Do List Container -->
+        <ul id="todo-list" class="todo-list">
+            <!-- To-Do items will be added here dynamically by JavaScript -->
+        </ul>
+    </div>
+
+<script src="main.js"></script>
+</body>
+</html>
